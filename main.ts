@@ -10,7 +10,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "Tomorrow BTC bounces off today's $46,191 low and reclaims $47,500 as shorts cover and dip buyers defend the flush after the -2.4% drop. The call dies if BTC trades below $46,100.";
+  "Tomorrow BTC bounces off today's $46,191 low and reclaims $47,500 as late shorts cover and spot dip buyers defend the flush after the -2.4% drop. The call dies if BTC trades below $46,100.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
